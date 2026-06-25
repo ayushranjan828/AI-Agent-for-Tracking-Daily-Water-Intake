@@ -1,0 +1,28 @@
+# Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Frontend
+streamlit>=1.39.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# AI / LLM
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-mistralai>=0.2.0
+mistralai>=1.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# HTTP Requests
+requests>=2.32.0
+
+# Scheduling & Logging
+apscheduler>=3.10.0
+loguru>=0.7.0
+
+# CLI
+typer>=0.12.0
